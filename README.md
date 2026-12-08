@@ -1,0 +1,1 @@
+# Necessita de um .env
