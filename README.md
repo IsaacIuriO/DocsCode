@@ -1,1 +1,1 @@
-# Necessita de um .env
+# Necessita de um `.env`
