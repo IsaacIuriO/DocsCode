@@ -3,9 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Carregando...</title>
+    <title>INICIE</title>
 </head>
 <body>
-    <h1>Carregando...</h1>
+    <button id="indexEJS">Iniciar</button>
+
+    <script>
+        // Botão: "Cadastrar"
+            const btnIniciar = document.getElementById("indexEJS")
+            btnIniciar.addEventListener("click", iniciarPagina)
+
+            async function iniciarPagina(){ window.location.href = "mvc/views/Usuario/index" }
+    </script>
 </body>
 </html>
