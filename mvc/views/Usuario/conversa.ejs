@@ -546,6 +546,7 @@
 
         /* Área de conversa */
         .chat-messages {
+            scroll-padding-top: 15px;
             display: flex;
             flex-direction: column;
             align-items: stretch;
@@ -569,7 +570,7 @@
             RENDERIZAÇÃO MARKDOWN
         =================================== */
 
-        #resposta {
+        .mensagem-ia {
             display: none;
             width: 100%;
             padding: 25px;
@@ -589,16 +590,16 @@
             animation: aparecerResposta 0.3s ease;
         }
 
-        #resposta:not(:empty) {
+        .mensagem-ia:not(:empty) {
             display: block;
         }
 
         /* Títulos */
 
-        #resposta h1,
-        #resposta h2,
-        #resposta h3,
-        #resposta h4 {
+        .mensagem-ia h1,
+        .mensagem-ia h2,
+        .mensagem-ia h3,
+        .mensagem-ia h4 {
             color: #ffffff;
             font-weight: 600;
             letter-spacing: -0.5px;
@@ -606,84 +607,84 @@
             margin: 25px 0 14px;
         }
 
-        #resposta h1 {
+        .mensagem-ia h1 {
             font-size: 25px;
             border-bottom: 1px solid var(--border);
             padding-bottom: 12px;
         }
 
-        #resposta h2 {
+        .mensagem-ia h2 {
             font-size: 21px;
         }
 
-        #resposta h3 {
+        .mensagem-ia h3 {
             font-size: 17px;
         }
 
-        #resposta h4 {
+        .mensagem-ia h4 {
             font-size: 15px;
         }
 
         /* Primeiro título sem margem excessiva */
 
-        #resposta > h1:first-child,
-        #resposta > h2:first-child,
-        #resposta > h3:first-child {
+        .mensagem-ia > h1:first-child,
+        .mensagem-ia > h2:first-child,
+        .mensagem-ia > h3:first-child {
             margin-top: 0;
         }
 
         /* Parágrafos */
 
-        #resposta p {
+        .mensagem-ia p {
             margin: 12px 0;
             color: #d8d2e4;
         }
 
         /* Negrito e itálico */
 
-        #resposta strong {
+        .mensagem-ia strong {
             color: #ffffff;
             font-weight: 600;
         }
 
-        #resposta em {
+        .mensagem-ia em {
             color: #c4b5fd;
         }
 
         /* Listas */
 
-        #resposta ul,
-        #resposta ol {
+        .mensagem-ia ul,
+        .mensagem-ia ol {
             padding-left: 26px;
             margin: 14px 0;
         }
 
-        #resposta li {
+        .mensagem-ia li {
             padding-left: 5px;
             margin: 7px 0;
             color: #ddd7e9;
         }
 
-        #resposta li::marker {
+        .mensagem-ia li::marker {
             color: var(--accent-light);
         }
 
         /* Links */
 
-        #resposta a {
+        .mensagem-ia a {
             color: #b5a2ff;
             text-decoration: none;
             border-bottom: 1px solid rgba(181, 162, 255, 0.35);
             overflow-wrap: anywhere;
         }
 
-        #resposta a:hover {
+        .mensagem-ia a:hover {
             color: #d2c5ff;
         }
 
         /* Código em linha */
 
-        #resposta :not(pre) > code {
+        .mensagem-ia :not(pre) > code {
             padding: 3px 7px;
             color: #d5c5ff;
             font-family: Consolas, monospace;
@@ -695,7 +696,7 @@
 
         /* Blocos de código */
 
-        #resposta pre {
+        .mensagem-ia pre {
             margin: 18px 0;
             padding: 18px;
 
@@ -714,7 +715,7 @@
             scrollbar-color: #51446e transparent;
         }
 
-        #resposta pre code {
+        .mensagem-ia pre code {
             padding: 0;
             color: inherit;
             background: transparent;
@@ -724,7 +725,7 @@
 
         /* Citações */
 
-        #resposta blockquote {
+        .mensagem-ia blockquote {
             margin: 18px 0;
             padding: 12px 18px;
 
@@ -735,13 +736,13 @@
             border-radius: 0 10px 10px 0;
         }
 
-        #resposta blockquote p:last-child {
+        .mensagem-ia blockquote p:last-child {
             margin-bottom: 0;
         }
 
         /* Tabelas */
 
-        #resposta table {
+        .mensagem-ia table {
             width: 100%;
             margin: 20px 0;
 
@@ -755,30 +756,30 @@
             border-radius: 10px;
         }
 
-        #resposta th,
-        #resposta td {
+        .mensagem-ia th,
+        .mensagem-ia td {
             padding: 12px 14px;
             text-align: left;
             border: 1px solid var(--border);
         }
 
-        #resposta th {
+        .mensagem-ia th {
             color: #ffffff;
             font-weight: 600;
             background: #302640;
         }
 
-        #resposta td {
+        .mensagem-ia td {
             color: #d8d2e4;
         }
 
-        #resposta tr:nth-child(even) {
+        .mensagem-ia tr:nth-child(even) {
             background: rgba(255, 255, 255, 0.025);
         }
 
         /* Separadores */
 
-        #resposta hr {
+        .mensagem-ia hr {
             margin: 24px 0;
             border: 0;
             border-top: 1px solid #443b52;
@@ -786,7 +787,7 @@
 
         /* Imagens */
 
-        #resposta img {
+        .mensagem-ia img {
             display: block;
             max-width: 100%;
             height: auto;
@@ -853,32 +854,32 @@
         /* Tabelas em telas pequenas */
 
         @media (max-width: 600px) {
-            #resposta {
+            .mensagem-ia {
                 padding: 17px;
                 font-size: 13px;
             }
 
-            #resposta h1 {
+            .mensagem-ia h1 {
                 font-size: 21px;
             }
 
-            #resposta h2 {
+            .mensagem-ia h2 {
                 font-size: 18px;
             }
 
-            #resposta pre {
+            .mensagem-ia pre {
                 padding: 13px;
                 font-size: 12px;
             }
 
-            #resposta table {
+            .mensagem-ia table {
                 display: block;
                 overflow-x: auto;
                 white-space: nowrap;
             }
 
-            #resposta th,
-            #resposta td {
+            .mensagem-ia th,
+            .mensagem-ia td {
                 padding: 9px 11px;
             }
         }
@@ -902,7 +903,7 @@
                 padding: 12px 5px 20px;
             }
 
-            #resposta {
+            .mensagem-ia {
                 padding: 18px;
                 font-size: 13px;
                 border-radius: 15px;
@@ -1258,91 +1259,99 @@
         chatForm.addEventListener("submit", async event => {
             event.preventDefault();
 
-            await enviarPergunta();
+            const pergunta = promptInput.value.trim();
+            if (!pergunta) {
+                alert("Digite uma solicitação.");
+                return;
+            }
 
-            promptInput.value = "";
-            sendButton.style.display = "none";
+            sendButton.disabled = true;
+            promptInput.disabled = true;
+
+            try {
+                await enviarPergunta(pergunta);
+            } finally {
+                promptInput.value = "";
+                promptInput.disabled = false;
+                sendButton.disabled = false;
+                sendButton.style.display = "none";
+                promptInput.focus();
+            }
         });
 
         // -----------------------------------
         // LÓGICA IA
         // -----------------------------------
 
-        // Histórico da conversa
+        // Histórico visual da conversa nesta página.
         let historicoConversa = [];
 
         function adicionarMensagem(tipo, conteudo) {
-
             const chatMessages = document.getElementById("chatMessages");
 
-            const mensagem = document.createElement("div");
+            if (!chatMessages) {
+                throw new Error("Área de mensagens não encontrada.");
+            }
 
+            const mensagem = document.createElement("div");
             mensagem.classList.add(
                 tipo === "user" ? "mensagem-usuario" : "mensagem-ia"
             );
 
             if (tipo === "user") {
-
                 mensagem.textContent = conteudo;
-
             } else {
-
                 mensagem.innerHTML = renderizarMarkdown(conteudo);
-
             }
 
             chatMessages.appendChild(mensagem);
-
             return mensagem;
         }
 
         function renderizarMarkdown(conteudo) {
-
-            // Configuração do Markdown
             marked.setOptions({
                 gfm: true,
                 breaks: false
             });
 
-            // Converte Markdown em HTML
-            const html = marked.parse(conteudo);
-
-            // Sanitiza o HTML antes de inseri-lo na página
-            const htmlSeguro = DOMPurify.sanitize(html);
-
-            return htmlSeguro;
+            const html = marked.parse(String(conteudo ?? ""));
+            return DOMPurify.sanitize(html);
         }
 
-        async function enviarPergunta() {
+        async function enviarPergunta(pergunta) {
+            const chatMessages = document.getElementById("chatMessages");
 
-            const pergunta = document.getElementById("pergunta").value;
-            const resposta = document.getElementById("resposta");
-
-            if (!pergunta.trim()) {
-                alert("Digite uma solicitação.");
+            if (!chatMessages) {
+                console.error("Elemento #chatMessages não encontrado.");
                 return;
             }
 
-            // Mensagem inicial
-            resposta.textContent = "Gerando documentação...";
+            // Mostra a pergunta e cria uma área própria para a resposta.
+            adicionarMensagem("user", pergunta);
+            const resposta = adicionarMensagem("assistant", "Gerando documentação...");
+
+            historicoConversa.push({
+                role: "user",
+                content: pergunta
+            });
+
+            // Leva o início da nova resposta para a área visível.
+            resposta.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
+            });
 
             try {
-
-                const requisicao = await fetch(
-                    "/usuario/conversa/gerar",
-                    {
-                        method: "POST",
-
-                        headers: {
-                            "Content-Type": "application/json"
-                        },
-
-                        body: JSON.stringify({
-                            pergunta: pergunta,
-                            tipo: "geral"
-                        })
-                    }
-                );
+                const requisicao = await fetch("/usuario/conversa/gerar", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        pergunta: pergunta,
+                        tipo: "geral"
+                    })
+                });
 
                 const dados = await requisicao.json();
 
@@ -1352,30 +1361,33 @@
                     );
                 }
 
-                // Obtém a resposta da OpenAI
-                const conteudo = dados.documento.resposta;
+                const conteudo = dados.documento?.resposta;
 
-                // Converte Markdown em HTML seguro
+                if (typeof conteudo !== "string" || !conteudo.trim()) {
+                    throw new Error("A IA não retornou um conteúdo válido.");
+                }
+
                 resposta.innerHTML = renderizarMarkdown(conteudo);
+
+                historicoConversa.push({
+                    role: "assistant",
+                    content: conteudo
+                });
 
                 console.log("Documento:", dados.documento);
 
             } catch (erro) {
+                console.error("Erro ao gerar documentação:", erro);
 
-                console.error("Erro:", erro);
-
-                // Mensagens de erro continuam como texto puro
                 resposta.textContent =
                     erro.message || "Erro ao comunicar com a IA.";
-
             }
 
-            // Rola até a resposta
-            document.getElementById("chatMessages").scrollTo({
-                top: 0,
-                behavior: "smooth"
+            // Mantém o início da resposta atual visível após a renderização.
+            resposta.scrollIntoView({
+                behavior: "smooth",
+                block: "start"
             });
-
         }
 
     </script>
